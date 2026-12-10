@@ -1,0 +1,107 @@
+# Providers: netwerken van internetproviders, hosting, cloud en VPN. Bij zo'n netwerk zegt de naam van het netwerk
+# niets over wie erachter zit; Insight zet er daarom een sterretje bij.
+#
+# Eén per regel: het nummer van het netwerk (AS-nummer) en de naam zoals die getoond wordt. Wat achter een # staat,
+# telt niet mee.
+#
+# Sites lezen dit bestand elke dag. Een regel erbij is er dus de dag erna overal.
+
+# Nederland
+AS1136 KPN
+AS8737 KPN
+AS21286 KPN
+AS33915 Ziggo en Vodafone
+AS6830 Liberty Global (Ziggo)
+AS50266 Odido
+AS13127 Odido
+AS31615 Odido
+AS15670 Odido (T-Mobile)
+AS15435 DELTA Fiber
+AS30925 DELTA Fiber
+AS206238 Freedom Internet
+AS12414 Solcon
+AS62105 Jonaz
+AS208864 Weserve
+AS35224 Plinq
+AS208033 Kliksafe
+AS20857 Signet
+AS28685 RoutIT
+AS39686 Eurofiber
+
+# België
+AS5432 Proximus
+AS6848 Telenet
+AS47377 Orange België
+AS12392 VOO
+AS9031 EDPnet
+
+# Rest van Europa
+AS3320 Deutsche Telekom
+AS3209 Vodafone Duitsland
+AS6805 O2 Duitsland
+AS8881 1&1
+AS3215 Orange Frankrijk
+AS12322 Free
+AS15557 SFR
+AS5410 Bouygues Telecom
+AS2856 BT
+AS5607 Sky
+AS5089 Virgin Media
+AS13285 TalkTalk
+AS35228 O2 Verenigd Koninkrijk
+AS3352 Telefónica Spanje
+AS12479 Orange Spanje
+AS12430 Vodafone Spanje
+AS3269 Telecom Italia
+AS30722 Vodafone Italië
+AS1267 WindTre
+AS12874 Fastweb
+AS3303 Swisscom
+AS6730 Sunrise
+AS8447 A1
+AS3301 Telia
+AS1257 Tele2 Zweden
+AS2119 Telenor Noorwegen
+AS3292 TDC
+AS5617 Orange Polen
+
+# Buiten Europa
+AS7922 Comcast
+AS7018 AT&T
+AS701 Verizon
+AS21928 T-Mobile VS
+AS20115 Charter
+AS22773 Cox
+AS812 Rogers
+AS577 Bell Canada
+AS852 Telus
+AS1221 Telstra
+AS14593 Starlink
+
+# Cloud, hosting, VPN en tussenstations
+AS16509 Amazon (AWS)
+AS14618 Amazon (AWS)
+AS8075 Microsoft (Azure)
+AS396982 Google Cloud
+AS13335 Cloudflare
+AS20940 Akamai
+AS16625 Akamai
+AS63949 Akamai (Linode)
+AS54113 Fastly
+AS22616 Zscaler
+AS62044 Zscaler
+AS9009 M247
+AS212238 Datacamp
+AS60068 Datacamp
+AS136787 PacketHub
+AS16276 OVH
+AS24940 Hetzner
+AS14061 DigitalOcean
+AS20473 Vultr
+AS51167 Contabo
+AS12876 Scaleway
+AS8560 IONOS
+AS60781 LeaseWeb
+AS49981 WorldStream
+AS31898 Oracle Cloud
+AS45102 Alibaba Cloud
